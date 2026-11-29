@@ -23,6 +23,6 @@ Concretely, my research balances three complementary priorities: statistical inn
 
 **Practical Utility.** I treat software development and adoption as integral parts of statistical research. Methods should translate into intuitive, computationally efficient tools that fit the workflows of domain scientists. Principled defaults, clear inputs, and informative diagnostics should minimize the need for custom modifications or statistical tuning. Assumptions and limitations should remain visible, supported by documentation and reproducible examples. My goal is to carry the statistical principles behind a method into its everyday use, making rigorous analysis accessible to the scientists who need it.
 
-Together, these priorities help the scientific community adopt new statistical methods, translating methodological innovation into meaningful improvements in everyday data analysis.
+Together, these priorities help translate statistical innovation into methods that the scientific community can readily adopt, improving the everyday practice of data analysis.
 
-These priorities come together in my work on perturbation genomics, where calibration, power, and computation must be addressed jointly to support reliable discoveries and informative experiments. Calibration addresses false discoveries; power guides experimental design; and efficient computation makes rigorous inference feasible at the scale of modern data.
+My work in perturbation genomics puts this vision into practice by addressing calibration, power, and computation jointly. Calibration supports reliable discoveries, power helps scientists design informative experiments, and efficient computation makes rigorous inference feasible at the scale of modern data.
