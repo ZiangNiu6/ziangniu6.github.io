@@ -19,6 +19,6 @@ author_profile: true
 
 ## Computationally efficient inferential methods for scientific research
 
-- Z. Niu, J. Meier, F.-X. Briol. *Discrepancy-based inference for intractable generative models using Quasi-Monte Carlo*. **Electronic Journal of Statistics**. ([paper](https://arxiv.org/abs/2106.11561), [code](https://github.com/johannnamr/Discrepancy-based-inference-using-QMC))
+- Z. Niu, J. Meier, F.-X. Briol. *Discrepancy-based inference for intractable generative models using Quasi-Monte Carlo*. **Electronic Journal of Statistics**. ([paper](https://arxiv.org/abs/2106.11561), [code](https://github.com/johannnamr/Discrepancy-based-inference-using-QMC), [slides](https://ziangniu6.github.io/files/LIKE_Talk.pdf))
 - Z. Niu, Z. Huang, J. Ray Choudhury, E. Katsevich. *Saddlepoint approximations for plug-in resampling*. Accepted at **Biometrika**. ([paper](https://arxiv.org/pdf/2407.08911v5), [code](https://github.com/Katsevich-Lab/spacrt-manuscript), [slides](https://ziangniu6.github.io/files/spaCRT-slides.pdf))
 - Z. Huang, Z. Niu. *Computationally efficient goodness-of-fit tests through kernelized Stein discrepancy*. Under revision at **Journal of the Royal Statistical Society: Series B**. ([paper](https://arxiv.org/abs/2512.20007), [code](https://github.com/ZiangNiu6/SKSD-reproduction-code))
